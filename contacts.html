@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacts | Kate Angela U. Bolado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pg-contacts">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Kate Bolado</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contacts.html" class="active">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Contacts</p>
+        <h1>Let's <span class="script">connect</span></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Get in touch</h2>
+          <p>I welcome opportunities for collaboration, internships and conversation about technology.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:katebolado12345@gmail.com">katebolado12345@gmail.com</a></li>
+            <li><span>Facebook</span><a href="https://www.facebook.com/share/1A53mYr3xK" target="_blank" rel="noopener">Kate Angela U. Bolado</a></li>
+            <li><span>LinkedIn</span><a href="https://ph.linkedin.com/in/kate-angela-bolado-1b880936a" target="_blank" rel="noopener">Kate Angela Bolado</a></li>
+            <li><span>GitHub</span><a href="https://github.com/KateBolado" target="_blank" rel="noopener">Kate Angela U. Bolado</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/kaytieeiieie?fqnt=MTZrejE1N2puZ29ocw==" target="_blank" rel="noopener">Kate Angela U. Bolado</a></li>
+          </ul>
+        </div>
+
+        <div class="form-wrap">
+          <h2>Send a message</h2>
+          <form id="contact-form" action="mailto:katebolado12345@gmail.com" method="post" enctype="text/plain">
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Your full name" required></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Your email address" required></div>
+            <div class="field"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="What is this about?" required></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+            <button type="submit" class="btn btn-primary">Open Email App</button>
+          </form>
+          <p class="form-note"><strong>Note:</strong> This opens a prefilled draft in your default email app. Review it and press Send to deliver your message. If no email app opens, email <a href="mailto:katebolado12345@gmail.com">katebolado12345@gmail.com</a>.</p>
+          <script>
+            document.getElementById('contact-form').addEventListener('submit', function (event) {
+              event.preventDefault();
+              const form = event.currentTarget;
+              const data = new FormData(form);
+              const subject = `Portfolio message: ${data.get('subject')}`;
+              const body = [
+                `Name: ${data.get('name')}`,
+                `Email: ${data.get('email')}`,
+                '',
+                data.get('message')
+              ].join('\n');
+              window.location.href = `mailto:katebolado12345@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            });
+          </script>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; 2026 Kate Angela U. Bolado. All rights reserved.</p>
+      <p>Computer Science Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>
