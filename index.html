@@ -1,92 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kate Angela U. Bolado | Computer Science Student</title>
+  <meta name="description"
+    content="Portfolio of Kate Angela U. Bolado, a first-year Computer Science student at the University of Cabuyao.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Pinyon+Script&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="pg-index">
+
+<body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="index.html" class="brand">Kate Bolado</a>
+      <a href="#home" class="brand">Kate Bolado</a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
       <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
       <nav aria-label="Main navigation">
         <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="education.html">Education</a></li>
-          <li><a href="achievements.html">Achievements</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">Welcome to my portfolio</p>
-          <h1>Kate Angela <span class="script">U. Bolado</span></h1>
-          <p class="subtitle">Computer Science Student &bull; Aspiring Developer</p>
-          <p class="lead">Turning ideas into clean, creative and reliable web applications.</p>
-          <div class="btn-row">
-            <a href="about.html" class="btn btn-primary">Explore My Portfolio</a>
-            <a href="contacts.html" class="btn btn-outline">Contact Me</a>
+    <!-- ==================== A. HOME / PROFILE ==================== -->
+    <div id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Welcome to my portfolio</p>
+            <h1>Kate Angela <span class="script">U. Bolado</span></h1>
+            <p class="subtitle">BS Computer Science &bull; 1st Year</p>
+            <p class="lead">Turning ideas into clean, creative and reliable web applications.</p>
+            <blockquote class="motto">
+              &ldquo;Build with curiosity, grow with consistency.&rdquo;
+              <cite>My motto</cite>
+            </blockquote>
+            <div class="btn-row">
+              <a href="#about" class="btn btn-primary">Explore My Portfolio</a>
+              <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="profile-ring">
+              <img src="kate-removebg-preview.png" alt="Profile photo of Kate Angela U. Bolado" class="profile-img">
+            </div>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="profile-ring">
-            <img src="kate-removebg-preview.png" alt="Profile photo of Kate Angela U. Bolado" class="profile-img">
+      </section>
+
+      <section class="intro">
+        <div class="container intro-grid">
+          <div class="intro-text">
+            <h2>Hi, I'm Kate</h2>
+            <p>I am a dedicated first-year Computer Science student at the University of Cabuyao. I enjoy turning ideas
+              into creative and reliable web applications. This portfolio presents my education, achievements and the
+              direction I am heading in programming and design.</p>
+            <p>Thank you for visiting. I treat computing as both a discipline and a craft: careful logic, thoughtful
+              design and steady improvement. Use the menu above to learn more about my background and what I aspire to
+              become.</p>
+            <p>If you're interested in collaborating or have any questions, feel free to reach out!</p>
+          </div>
+          <ul class="stat-row">
+            <li><strong>1st</strong><span>Academic Year Level</span></li>
+            <li><strong>1.XX</strong><span>GWA</span></li>
+            <li><strong>2</strong><span>Projects</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="focus">
+        <div class="container">
+          <h2 class="focus-title">Objectives</h2>
+          <div class="focus-grid">
+            <article class="focus-card">
+              <span class="focus-no">01</span>
+              <h3>Learn</h3>
+              <p>Building strong foundations in programming, algorithms and how computers really work.</p>
+            </article>
+            <article class="focus-card">
+              <span class="focus-no">02</span>
+              <h3>Build</h3>
+              <p>Turning ideas into working projects, from small tools to complete web applications.</p>
+            </article>
+            <article class="focus-card">
+              <span class="focus-no">03</span>
+              <h3>Grow</h3>
+              <p>Improving every day through feedback, teamwork, new community involvement and curiosity about new
+                technology.</p>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section class="intro">
-      <div class="container intro-grid">
-        <div class="intro-text">
-          <h2>Hi, I'm Kate</h2>
-          <p>I am a 1st year dedicated  computer science student currently studying in University of Cabuyao. I enjoy turning ideas into creative and reliable web. This portfolio presents my education, achievements and the direction I am heading in the field of programming and designing. </p>
-          <p>Thank you for visiting. I treat computing as both discipline and a craft: careful logic, thoughtful design and steady improvement. Browse the pages above go further learn about my background and what I aspire to became.</p>
-         <p>If you're interested in collaborating or have any questions, feel free to reach out!</p>
+    <!-- ==================== B. ABOUT ME / INFORMATION ==================== -->
+    <div id="about">
+      <section class="page-head">
+        <div class="container">
+          <p class="eyebrow">About Me</p>
+          <h1>The person behind <span class="script">the code</span></h1>
         </div>
-        <ul class="stat-row">
-          <li><strong>1st</strong><span>Academic Year Level</span></li>
-          <li><strong>1.XX</strong><span>GWA</span></li>
-          <li><strong>2</strong><span>Projects</span></li>
-        </ul>
-      </div>
-    </section>
+      </section>
 
-    <section class="focus">
-      <div class="container">
-        <h2 class="focus-title">Objectives</h2>
-        <div class="focus-grid">
-          <article class="focus-card">
-            <span class="focus-no">01</span>
-            <h3>Learn</h3>
-            <p>Building strong foundations in programming, algorithms and how computers really work.</p>
-          </article>
-          <article class="focus-card">
-            <span class="focus-no">02</span>
-            <h3>Build</h3>
-            <p>Turning ideas into working projects, from small tools to complete web applications.</p>
-          </article>
-          <article class="focus-card">
-            <span class="focus-no">03</span>
-            <h3>Grow</h3>
-            <p>Improving every day through feedback, teamwork, new community involvement and curiosity about new technology.</p>
-          </article>
+      <section class="section">
+        <div class="container about-layout">
+          <div class="about-main">
+            <article class="block">
+              <h2>Personal Information</h2>
+              <dl class="info-list">
+                <div>
+                  <dt>Full Name</dt>
+                  <dd>Kate Angela U. Bolado</dd>
+                </div>
+                <div>
+                  <dt>Birthday</dt>
+                  <dd>February 01, 2008</dd>
+                </div>
+                <div>
+                  <dt>Address</dt>
+                  <dd>Block 5 Lot 29 Celestine Ville, Brgy. Gulod, Cabuyao, Laguna 4025</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:katebolado12345@gmail.com">katebolado12345@gmail.com</a></dd>
+                </div>
+              </dl>
+            </article>
+            <article class="block">
+              <h2>Background</h2>
+              <p>I am a first-year Bachelor of Science in Computer Science student at the University of Cabuyao, driven
+                by curiosity, creativity and a passion for technology. My journey in computer science is fueled by my
+                interest in understanding how things work, exploring innovative ideas and developing solutions through
+                problem-solving and programming.</p>
+              <p>Beyond academics, I value leadership, collaboration and continuous learning. My involvement in student
+                organizations has allowed me to develop my communication skills, take on responsibilities and connect
+                with people who share the same drive to grow.</p>
+              <p>As I continue my journey, I aspire to strengthen my technical skills, explore new possibilities in
+                technology and work toward becoming a skilled developer.</p>
+            </article>
+            <article class="block">
+              <h2>Career Goals</h2>
+              <p>My goal is to become a skilled and versatile developer who can turn creative ideas into meaningful and
+                functional digital solutions. I aim to continuously improve my programming skills, explore different
+                technologies, and gain hands-on experience through personal projects and collaborative opportunities.
+              </p>
+            </article>
+            <article class="block">
+              <h2>Technical Interests</h2>
+              <ul class="tag-list">
+                <li>Web Development</li>
+                <li>Software Engineering</li>
+                <li>Artificial Intelligence</li>
+                <li>Java Programming</li>
+              </ul>
+            </article>
+            <article class="block">
+              <h2>Hobbies &amp; Interests</h2>
+              <p>Outside of coding I enjoy crafting, traveling and journaling. These keep me balanced and often inspire
+                fresh ideas for my projects.</p>
+            </article>
+          </div>
+
+          <aside class="about-side" aria-label="Skills and talents">
+            <h2>Technical Skills</h2>
+            <ul class="skills">
+              <li>
+                <div class="skill-top"><span>HTML &amp; CSS</span></div>
+              </li>
+              <li>
+                <div class="skill-top"><span>Java</span></div>
+              </li>
+              <li>
+                <div class="skill-top"><span>Git &amp; GitHub</span></div>
+              </li>
+            </ul>
+            <h2 class="mt">Soft Skills &amp; Talents</h2>
+            <ul class="tag-list">
+              <li>Problem Solving</li>
+              <li>Teamwork</li>
+              <li>Communication</li>
+              <li>Time Management</li>
+              <li>Adaptability</li>
+              <li>Critical Thinking</li>
+            </ul>
+          </aside>
         </div>
-      </div>
-    </section>
+      </section>
 
+      <!-- Educational Background -->
+      <section class="section sub-section" id="education">
+        <div class="container">
+          <h2 class="sub-title">Educational Background</h2>
+          <ol class="timeline">
+            <li class="tl-item current">
+              <span class="tl-icon" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-year">2026 – Present</span>
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p class="tl-school">University of Cabuyao</p>
+                <p>Currently studying programming, data structures, algorithms, databases, software engineering and web
+                  development.</p>
+              </div>
+            </li>
+            <li class="tl-item">
+              <span class="tl-icon" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-year">2024 – 2026</span>
+                <h3>Senior High School</h3>
+                <p class="tl-school">St. Ignatius Technical Institute of Business and Arts - Cabuyao Campus</p>
+                <p>Under Science, Technology, Engineering, and Mathematics (STEM) strand. Completed science, mathematics
+                  and ICT related lessons.</p>
+              </div>
+            </li>
+            <li class="tl-item">
+              <span class="tl-icon" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-year">2020 – 2024</span>
+                <h3>Junior High School</h3>
+                <p class="tl-school">Gulod National High School</p>
+                <p>Under ICT track. Built a strong academic foundation and first discovered an interest in computers and
+                  technology through robotics.</p>
+              </div>
+            </li>
+            <li class="tl-item">
+              <span class="tl-icon" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-year">2014 – 2020</span>
+                <h3>Elementary Education</h3>
+                <p class="tl-school">Gulod Elementary School</p>
+                <p>Early education years.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Achievements -->
+      <section class="section sub-section" id="achievements">
+        <div class="container">
+          <h2 class="sub-title">Achievements</h2>
+          <div class="ach-grid">
+            <article class="ach">
+              <figure class="media"><img src="Java Console Program.png"
+                  alt="Screenshot of the Galactic Fleet Java console program"></figure>
+              <span class="category">Project</span>
+              <h3>Galactic Fleet Java Console Based Program</h3>
+              <time datetime="2026-09">September 2026</time>
+              <p>A java console-based program simulating a galactic fleet management system featuring methods, loops, 1d
+                and 2d arrays.</p>
+            </article>
+            <article class="ach">
+              <figure class="media"><img src="Certificate of Academic Excellence.png"
+                  alt="Academic Excellence Award certificate"></figure>
+              <span class="category">Certificate</span>
+              <h3>Academic Excellence Award</h3>
+              <time datetime="2026-04">April 2026</time>
+              <p>With Highest Honor under STEM strand on Senior High School at St. Ignatius Technical Institute of
+                Business and Arts - Cabuyao Campus.</p>
+            </article>
+            <article class="ach">
+              <figure class="media"><img src="Project 1.png" alt="Screenshot of the ACSS website"></figure>
+              <span class="category">Project</span>
+              <h3>Association of Computer Science Students (ACSS) Website</h3>
+              <time datetime="2026-09">September 2026</time>
+              <p>Simple website showing ACSS background; mission, vision and preamble, executive officers, committees
+                and events.</p>
+            </article>
+            <article class="ach">
+              <figure class="media"><img src="Certificate of Recognition as Officer in Organization.png"
+                  alt="Certificate of recognition as ACSS officer"></figure>
+              <span class="category">Extracurricular</span>
+              <h3>ACSS 1st year Representative</h3>
+              <time datetime="2026-07">July 2026</time>
+              <p>Elected as the first-year representative for the Association of Computer Science Students.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== CONTACT ==================== -->
+    <div id="contact">
+      <section class="page-head">
+        <div class="container">
+          <p class="eyebrow">Contact</p>
+          <h1>Let's <span class="script">connect</span></h1>
+        </div>
+      </section>
+
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <p class="contact-kicker">Contact</p>
+            <h2>Get in touch</h2>
+            <p class="contact-intro">I welcome opportunities for collaboration, internships and conversation about
+              technology.</p>
+
+            <ul class="contact-grid">
+              <li class="wide">
+                <a href="mailto:katebolado12345@gmail.com">
+                  <span class="c-icon">@</span>
+                  <span class="c-text"><small>Email</small><strong>katebolado12345@gmail.com</strong></span>
+                  <span class="c-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/share/1A53mYr3xK" target="_blank" rel="noopener">
+                  <span class="c-icon">f</span>
+                  <span class="c-text"><small>Facebook</small><strong>Kate Angela U. Bolado</strong></span>
+                  <span class="c-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://ph.linkedin.com/in/kate-angela-bolado-1b880936a" target="_blank" rel="noopener">
+                  <span class="c-icon">in</span>
+                  <span class="c-text"><small>LinkedIn</small><strong>Kate Angela Bolado</strong></span>
+                  <span class="c-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/KateBolado" target="_blank" rel="noopener">
+                  <span class="c-icon">GH</span>
+                  <span class="c-text"><small>GitHub</small><strong>Kate Angela U. Bolado</strong></span>
+                  <span class="c-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/kaytieeiieie?fqnt=MTZrejE1N2puZ29ocw==" target="_blank"
+                  rel="noopener">
+                  <span class="c-icon">IG</span>
+                  <span class="c-text"><small>Instagram</small><strong>Kate Angela U. Bolado</strong></span>
+                  <span class="c-arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
   </main>
 
   <footer class="site-footer">
@@ -95,5 +356,37 @@
       <p>Computer Science Portfolio</p>
     </div>
   </footer>
+
+  <script>
+
+    // Highlight the nav link of the section currently in view + close mobile menu on click
+    (function () {
+      var links = document.querySelectorAll('.nav-links a');
+      var toggle = document.getElementById('nav-toggle');
+      links.forEach(function (a) {
+        a.addEventListener('click', function () { toggle.checked = false; });
+      });
+      if (!('IntersectionObserver' in window)) return;
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          links.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+          });
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      ['home', 'about', 'contact'].forEach(function (id) { spy.observe(document.getElementById(id)); });
+
+      // Fade-in on scroll
+      var items = document.querySelectorAll('.block, .about-side, .tl-item, .ach');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    })();
+  </script>
 </body>
+
 </html>
